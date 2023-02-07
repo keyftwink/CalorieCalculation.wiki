@@ -1,3 +1,4 @@
+```java
 package com.example.testirovanie;
 
 import javafx.application.Platform; import org.junit.jupiter.api.BeforeAll;
@@ -34,5 +35,5 @@ public void getPassword() {
     User user = new User("firstname","String lastName","zxc","123qweasd","String location","String gender");
     assertEquals("123qweasd",user.getPassword());
 }
-
+```
 ![image](https://user-images.githubusercontent.com/101409447/217301152-93b82ad4-9c2a-4126-9730-e436ecaf6ef3.png)
