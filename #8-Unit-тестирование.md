@@ -1,7 +1,8 @@
 ```java
 package com.example.testirovanie;
 
-import javafx.application.Platform; import org.junit.jupiter.api.BeforeAll;
+import javafx.application.Platform;
+ import org.junit.jupiter.api.BeforeAll;
 
 import static org.junit.Assert.*;
 
